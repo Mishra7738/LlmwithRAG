@@ -1,0 +1,6 @@
+renv/
+venv/
+__pycache__/
+faiss_db/
+.env
+*.pyc

@@ -1,0 +1,2000 @@
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Physics Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the IoT Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, International Hostel is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Boys Hostel A is available for students.
+Q: Which labs are available?
+A: Students can use the Computer Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
+Q: Is hostel available?
+A: Yes, Girls Hostel B is available for students.
+Q: Which labs are available?
+A: Students can use the AI Lab.
+Q: Is WiFi available?
+A: Yes, high-speed WiFi is available on campus.
+Q: Does college provide placement?
+A: Yes, placement assistance is provided.
